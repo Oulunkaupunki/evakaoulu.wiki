@@ -33,7 +33,7 @@ eVaka hakee n채m채 tiedot 10 minuutin v채lein Nekku rajapinnasta. -- Tarkenna t�
 * Erityisruokavalio lista
 
 _* Ruoan rakenne lista -- Tarvitaanko rakennetta?_
-
+_* Mahdolliset Nekku-lista ruoista, joita voidaan tilata - Onko rajapintaa olemassa (MealTypeMapperin kovakoodauksen sijasta)_
 
 # Nekku-j채rjestelm채채n eVakasta synkronoitavat tiedot
 
