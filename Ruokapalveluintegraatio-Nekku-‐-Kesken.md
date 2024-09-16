@@ -54,3 +54,4 @@ _Kullakin kunnalla käytetään eri versiota `MealTypeMapper`istä joka muuttaa 
 * Voisiko MealTypet, tulla jotenkin Nekku-järjestelmästä eVakaan, jotta osattaisiin tehdä oikein tilauksia, eikä toisen järjestelmän ID:t ole eVakan koodissa?
 * Ryhmäkohtainen customerID miten se liittyy tilaukseen Nekkussa? 
 * Miten toimitaan, jos on retkilounas / joululounas, jottei tule kahta eri tilausta?
+* Voidaanko tehdä tilaukset eVakasta Nekkuun esim. luonnokseksi, jolloin käydään hyväksymässä tilaus / Voisi olla ainakin hyvä välitila testauksissa.
