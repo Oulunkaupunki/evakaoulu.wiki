@@ -18,11 +18,15 @@ Lapselle tilataan päiväkodin esiopetusaikana tarjottavat ruoat.
 
 # Asetukset
 * Ryhmäkohtainen Nekku asiakasnumero
+![image](https://github.com/user-attachments/assets/82034af3-dcda-48a4-99e4-063482d8fc8b)
 * Päiväkodin ruokailuajat
+![image](https://github.com/user-attachments/assets/e6feaf91-0293-4cec-87dd-55b30ecc0dc5)
 * Päiväkodin aukiolopäivät
 * Päiväkodin esiopetusaika
 * Esiopetuksen toimintakaudet
 * Lapsen erityisruokavalio ja ruoan rakenne
+![image](https://github.com/user-attachments/assets/e7e5b93e-247b-4edf-93cb-9f55700235f2)
+
 
 # Nekku-järjestelmästä eVakaan synkronoitavat tiedot
 eVaka hakee nämä tiedot 10 minuutin välein Nekku rajapinnasta. -- Tarkenna tämä!
