@@ -30,7 +30,8 @@ Lapselle tilataan päiväkodin esiopetusaikana tarjottavat ruoat.
 
 # Nekku-järjestelmästä eVakaan synkronoitavat tiedot
 eVaka hakee nämä tiedot 10 minuutin välein Nekku rajapinnasta. -- Tarkenna tämä!
-* Ruokavalio lista
+* Erityisruokavalio lista
+
 _* Ruoan rakenne lista -- Tarvitaanko rakennetta?_
 
 _# Feature-flagit_
