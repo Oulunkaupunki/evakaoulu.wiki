@@ -52,3 +52,4 @@ _- `evaka.integration.jamix.password`: HTTP Basic Auth -salasana_
 # Kuntakohtainen kustomointi - Tarkennettava
 _Kullakin kunnalla käytetään eri versiota `MealTypeMapper`istä joka muuttaa ruokatyypin, esim. `MealType.LUNCH_PRESCHOOL`, Jamix-tilauksessa käytettäväksi mealID-tunnisteeksi. Käytettävän `MealTypeMapper`in voi asettaa kunnan Spring konfiguraatiossa._
 * Voisiko MealTypet, tulla jotenkin Nekku-järjestelmästä eVakaan, jotta osattaisiin tehdä oikein tilauksia, eikä toisen järjestelmän ID:t ole eVakan koodissa?
+* Ryhmäkohtainen customerID miten se liittyy tilaukseen Nekkussa? 
