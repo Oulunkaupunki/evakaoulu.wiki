@@ -34,6 +34,10 @@ eVaka hakee nämä tiedot 10 minuutin välein Nekku rajapinnasta. -- Tarkenna t�
 
 _* Ruoan rakenne lista -- Tarvitaanko rakennetta?_
 
+
+# Nekku-järjestelmään eVakasta synkronoitavat tiedot
+
+
 _# Feature-flagit_
 _Asettamalla front-end feature flag `jamixIntegration` `false`ksi voidaan piilottaa henkilökuntanäkymästä kaikki ruokatilauksiin liittyvät osiot; esim. päiväkodin ruokailuajat, ruokalijaraportti ja lapsen ruokavalio._
 _# Ympäristömuuttujat / Spring propertyt_
@@ -44,5 +48,6 @@ _- `evaka.integration.jamix.url`: Jamix-rajapinnan URL operaation nimeen asti, e
 _- `evaka.integration.jamix.user`: HTTP Basic Auth -käyttäjätunnus_
 _- `evaka.integration.jamix.password`: HTTP Basic Auth -salasana_
 
-_# Kuntakohtainen kustomointi - Tarkennettava_
+# Kuntakohtainen kustomointi - Tarkennettava
 _Kullakin kunnalla käytetään eri versiota `MealTypeMapper`istä joka muuttaa ruokatyypin, esim. `MealType.LUNCH_PRESCHOOL`, Jamix-tilauksessa käytettäväksi mealID-tunnisteeksi. Käytettävän `MealTypeMapper`in voi asettaa kunnan Spring konfiguraatiossa._
+* Voisiko MealTypet, tulla jotenkin Nekku-järjestelmästä eVakaan, jotta osattaisiin tehdä oikein tilauksia, eikä toisen järjestelmän ID:t ole eVakan koodissa?
