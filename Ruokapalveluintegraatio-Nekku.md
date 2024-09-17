@@ -55,3 +55,6 @@ _Kullakin kunnalla käytetään eri versiota `MealTypeMapper`istä joka muuttaa 
 * Ryhmäkohtainen customerID miten se liittyy tilaukseen Nekkussa? 
 * Miten toimitaan, jos on retkilounas / joululounas, jottei tule kahta eri tilausta?
 * Voidaanko tehdä tilaukset eVakasta Nekkuun esim. luonnokseksi, jolloin käydään hyväksymässä tilaus / Voisi olla ainakin hyvä välitila testauksissa.
+* Pitääkö WooCommerceeen rakentaa uusia rajapintoja?
+* Testiympäristö / tuotannossa oleva testipäiväkoti?
+* Mitä jos lähettää uudeelleen tilauksen? -> Jamixissa ylikirjoittaa, entä Nekku
