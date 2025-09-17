@@ -1,4 +1,4 @@
-# Data Warehouse Integration (DW)
+
 eVaka data is sent to dedicated data warehouse daily through a scheduled job. DW reports (csv -format) are exported to the Oulu SFTP and from there DW fetches the exported csv -reports. The scheduled job runs as part of eVaka service, which does all the data querying and exporting to SFTP. All exported reports are also backed up to eVaka environments S3 storage just in case.
 
 All reports are made via SQL scripts/queries found in [DwQueries class](https://github.com/Oulunkaupunki/evakaoulu/blob/main/service/src/main/kotlin/fi/ouka/evakaoulu/dw/DwQueries.kt). Every report is customized and made based on a concrete need. Below is briefly described the contents of each DW report and database enum types used in them:
