@@ -89,6 +89,24 @@ Fields in csv -report:
 | tuen_taso                        | Enum: fi.espoo.evaka.assistanceneed.decision.AssistanceLevel              |
 | tila                             | Enum: fi.espoo.evaka.assistanceneed.decision.AssistanceNeedDecisionStatus |
 
+### Child reservations
+
+Child reservation report aims to tell how attendance reservations are compared to actual child attendance in units. This report is taken from previous 3 months time.
+
+Query function: `getChildReservations`
+
+Fields in csv -report:
+
+| Name            | Type     |
+|-----------------|----------|
+| lapsen_id       | Date     |
+| paivamaara      | UUID     |
+| varaus_alkaa    | String   |
+| varaus_paattyy  | String   |
+| toteuma_alkaa   | String   |
+| toteuma_paattyy | String   |
+| yksikon_id      | UUID     |
+
 
 ### Daily info
 Daily info contains -report contains all currently active placement related data per child.
