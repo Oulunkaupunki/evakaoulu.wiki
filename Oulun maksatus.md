@@ -18,7 +18,7 @@ Palvelustelimaksatus on eVakan kuntakohtainen mukautus, joka on rakennettu Oulun
 
 Määrittelyt palvelustelimaksatuksesta löytyvät kunnan [Teamsista](https://oulunkaupunki.sharepoint.com/:x:/r/sites/Vaka-eVaka-tyoryhmat-Implementaatiojaintegraatio/Jaetut%20asiakirjat/Implementaatio%20ja%20integraatio/K%C3%A4ytt%C3%B6%C3%B6notto/Palvelusetelimaksatus/IntimePlus_eVaka_palvelusetelimaksatus_kuvaus_20220607.xlsx?d=w3d3d38b4db334d90a4dc526d3597c580&csf=1&web=1&e=C9xlYQ)
 
-Määrittelyn perusteella tehty Oulun laskutuksen lähdekoodi löytyy täältä: [Payment](https://github.com/Oulunkaupunki/evakaoulu/tree/958a0e5d43b6a758b53ad1549abdc0b139723c05/service/src/main/kotlin/fi/ouka/evakaoulu/payment/service) 
+Määrittelyn perusteella tehty Oulun palvelusetelimaksatuksen lähdekoodi löytyy täältä: [Payment](https://github.com/Oulunkaupunki/evakaoulu/tree/958a0e5d43b6a758b53ad1549abdc0b139723c05/service/src/main/kotlin/fi/ouka/evakaoulu/payment/service) 
 
 
 ---
